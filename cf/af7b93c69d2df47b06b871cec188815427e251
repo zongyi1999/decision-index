@@ -1,0 +1,19 @@
+submissions/README.md
+  s_070282c9dc50f1::t_0c9c97cc3b5768 3,7,9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "cfaf7b93c69d2df47b06b871cec188815427e251",
+  "prompts": {},
+  "sessions": {
+    "s_070282c9dc50f1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27aea-63ae-71a3-a639-d43754d03731",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zongyi1999 <lizongyi.lzy@antgroup.com>"
+    }
+  }
+}
